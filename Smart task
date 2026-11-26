@@ -1,0 +1,8 @@
+It includes:
+- Add, edit and delete tasks
+- Mark tasks as completed
+- Set task priority and due date
+- Search and filter tasks
+- AI-style smart task suggestions
+- Save tasks in browser using LocalStorage
+- Responsive design for mobile and desktop
